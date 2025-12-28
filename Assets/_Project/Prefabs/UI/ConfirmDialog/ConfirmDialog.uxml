@@ -1,0 +1,13 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Project/Prefabs/UI/ConfirmDialog/ConfirmDialog.uss?fileID=7433441132597879392&amp;guid=81bfc5b7405398442ab17fe92890e616&amp;type=3#ConfirmDialog" />
+    <ui:VisualElement name="ConfirmOverlay" style="flex-grow: 1;">
+        <ui:VisualElement name="ConfirmPanel" style="flex-grow: 1; width: 756px; height: auto;">
+            <ui:Label text="Label" name="titleLabel" style="-unity-font-definition: url(&quot;project://database/Assets/_Project/Art/UI/Fonts/GoogleSans-Medium.ttf?fileID=12800000&amp;guid=70ebe6cdfe54ef949b8857dc913dadd6&amp;type=3#GoogleSans-Medium&quot;); font-size: 50px;" />
+            <ui:Label text="Label" name="messageLabel" style="font-size: 70px; -unity-font-definition: url(&quot;project://database/Assets/_Project/Art/UI/Fonts/GoogleSans-Bold.ttf?fileID=12800000&amp;guid=22d7a77058a8a59408b9b02dd7e3f268&amp;type=3#GoogleSans-Bold&quot;);" />
+            <ui:VisualElement name="ButtonsRow" style="flex-grow: 1;">
+                <ui:Button text="Button" name="yesButton" style="min-width: 300px; min-height: 100px;" />
+                <ui:Button text="Button" name="noButton" style="min-width: 300px; min-height: 100px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,97 @@
+/* Full screen dim background */
+#ConfirmOverlay {
+    position: absolute;
+    left: 0; 
+    top: 0; 
+    right: 0; 
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dialog card - compact and centered */
+#ConfirmPanel {
+    width: 420px;
+    height: auto;
+    padding: 36px 40px;
+    border-radius: 12px;
+    background-color: rgb(50, 50, 52);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.15);
+    max-height: 350px;
+}
+
+/* Title */
+#titleLabel {
+    -unity-font-style: bold;
+    font-size: 22px;
+    color: rgb(255, 255, 255);
+    margin-bottom: 16px;
+    -unity-text-align: middle-center;
+}
+
+/* Message */
+#messageLabel {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 28px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+}
+
+/* Buttons row */
+#ButtonsRow {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Base button style */
+Button {
+    height: 38px;
+    min-width: 110px;
+    padding-left: 24px;
+    padding-right: 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    border-width: 0;
+    transition-duration: 0.15s;
+    -unity-font-style: bold;
+}
+
+/* Yes button - danger style */
+#yesButton {
+    background-color: rgb(220, 60, 60);
+    color: rgb(255, 255, 255);
+}
+
+#yesButton:hover {
+    background-color: rgb(240, 80, 80);
+    scale: 1.02;
+}
+
+#yesButton:active {
+    background-color: rgb(200, 50, 50);
+    scale: 0.98;
+}
+
+/* No button - secondary style */
+#noButton {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: rgb(255, 255, 255);
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+#noButton:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.3);
+    scale: 1.02;
+}
+
+#noButton:active {
+    background-color: rgba(255, 255, 255, 0.08);
+    scale: 0.98;
+}
